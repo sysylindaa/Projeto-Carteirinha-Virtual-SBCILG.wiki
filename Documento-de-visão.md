@@ -21,11 +21,20 @@ fim todos os recursos do produto apresentados.
 # 2. Posição #
 ## 2.1 Oportunidade de negócio
 Oportunidade de Negócios
-A forma como se dá o controle e a falta de identificação dos alunos , principalmente nas escolas públicas e federais devido ao número enorme de alunos, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados que deveriam ser de formalidade dos professores e equipe academica.
+A forma como se dá o controle e a falta de identificação dos alunos , principalmente nas escolas públicas e federais devido ao número enorme de alunos, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados que deveriam ser de formalidade dos professores e equipe acadêmica.
 Nosso projeto visa solucionar este problema por meio do controle do sistema de identificação dos alunos e gerar esses dados aos professores.
 ## Instrução do problema 
 | O problema seria            |  Falta de identificação dos alunos e o controle de presença       |
 | ---------------------| --------------------------------------------------------|
 | **Que afeta**               |  Professores, alunos, controle acadêmico e responsáveis|
-| **Cujo impacto é**          | falta do controle de identificação e controle de presença  |
-| **E uma boa solução seria** | |
+| **Cujo impacto é**          | evasão escolar, desistência da instituição, falta de controle do controle acadêmico e responsáveis  |
+| **E uma boa solução seria** |  um controle eficaz e detalhado da vida acadêmica dos alunos com maior integração dos responsáveis.|
+
+## 2.3 Instrução de posição do produto
+| Para    | o corpo docente e responsáveis  |
+| ------- | ------------------- |
+| que     | necessitam ter uma ferramenta de controle da frequência do aluno|
+| o(a)    | Campus Angical é uma aplicação web|
+| que     | O software fornece uma visão geral dos padrões de frequência da população estudantil, ao mesmo tempo em que permite detalhar o nível individual para ver o que está acontecendo com um aluno específico e aumentando o controle a direção. || 
+| diferente do| método tradicional feito manualmente e do site Q-Acadêmico   |
+| nosso  produto| é uma alternativa gratuita e vantajosa para o problema existente.    |
