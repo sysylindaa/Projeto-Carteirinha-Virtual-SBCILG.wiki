@@ -18,4 +18,5 @@ problemas da criação dessa solução. O documento está dividido da seguinte
 maneira: primeiro especificando o problema o que motivou a chegar na solução ,
 em segundo descrevendo as partes importantes para descrever o problema, e por
 fim todos os recursos do produto apresentados.
-
+# 2. POSIÇÃO #
+# 2.1 Oportunidade de negocio
