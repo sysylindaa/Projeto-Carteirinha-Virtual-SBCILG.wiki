@@ -1,9 +1,9 @@
 # PROJETO CARTEIRINHA VIRTUAL #
-# 1. Introdução 
-# 1.1 Propósito
+# 1. Introdução #
+## 1.1 Propósito
 Este documento tem como objetivo a falta de identificação e controle de presença
 dos alunos do Instituto Campus Angical.
-# 1.2 Escopo
+## 1.2 Escopo
 Este projeto tem como finalidade de informar o controle acadêmico a
 necessidade de controlar a frequência e identificar cada aluno do campus.
 O controle acadêmico buscar uma solução de controlar a presença dos alunos ,
@@ -11,12 +11,21 @@ sendo que, deve possuir as características principais das funcionalidades do
 projeto.
 Deve monitorar a presença e a falta de identificação dos alunos e mantendo os
 responsáveis informados.
-# 1.3 Visão geral
+## 1.3 Visão geral
 Este documento descreve detalhadamente todas as características do sistema
 acadêmico do Instituto Campus Angical a ser desenvolvido,especificando os
 problemas da criação dessa solução. O documento está dividido da seguinte
 maneira: primeiro especificando o problema o que motivou a chegar na solução ,
 em segundo descrevendo as partes importantes para descrever o problema, e por
 fim todos os recursos do produto apresentados.
-# 2. POSIÇÃO #
-# 2.1 Oportunidade de negocio
+# 2. Posição #
+## 2.1 Oportunidade de negócio
+Oportunidade de Negócios
+A forma como se dá o controle e a falta de identificação dos alunos , principalmente nas escolas públicas e federais devido ao número enorme de alunos, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados que deveriam ser de formalidade dos professores e equipe academica.
+Nosso projeto visa solucionar este problema por meio do controle do sistema de identificação dos alunos e gerar esses dados aos professores.
+## Instrução do problema 
+| O problema seria            |  Falta de identificação dos alunos e o controle de presença       |
+| ----------------------------| --------------------------------------------------- --------------|
+| **Que afeta**               |  Professores, alunos, controle acadêmico e responsáveis|
+| **Cujo impacto é**          | falta do controle de identificação e controle de presença  |
+| **E uma boa solução seria** |
