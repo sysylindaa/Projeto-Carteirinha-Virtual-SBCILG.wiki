@@ -25,7 +25,7 @@ A forma como se dá o controle e a falta de identificação dos alunos , princip
 Nosso projeto visa solucionar este problema por meio do controle do sistema de identificação dos alunos e gerar esses dados aos professores.
 ## Instrução do problema 
 | O problema seria            |  Falta de identificação dos alunos e o controle de presença       |
-| ----------------------------| --------------------------------------------------- --------------|
+| ---------------------| --------------------------------------------------------|
 | **Que afeta**               |  Professores, alunos, controle acadêmico e responsáveis|
 | **Cujo impacto é**          | falta do controle de identificação e controle de presença  |
-| **E uma boa solução seria** |
+| **E uma boa solução seria** | |
