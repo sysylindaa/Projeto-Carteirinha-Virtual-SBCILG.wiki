@@ -54,4 +54,9 @@ Nosso projeto visa solucionar este problema por meio do controle do sistema de i
 | Corpo Docente | Terão a confirmação de presença dos alunos em suas aulas. |
 | Diretoria | Receber informações sobre a entrada/saídas dos alunos, presença nas aulas e seus dados. |
 
+## 3.5. Principais da parte interessada ou ou do Usuário ##
 
+| Necessidade | Prioridade | Interesses | Solução Atual | Solução Proposta |
+| Gerir a vida acadêmica dos alunos. | Alta | Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. | Nenhuma solução atual para este problema. | Exercer uma gestão mais eficiente da vida acadêmica dos alunos com o auxílio de um sistema de software prático. |
+| Confirmação de presença do aluno em sala de aula. | Alta | A chamada é feita da maneira tradicional, aluno por aluno, tomando muito tempo da aula. | Cada professor terá seu QR Code, dessa forma os alunos poderão confirmar presença por meio do celular, utilizando o scanner. |
+| Identificação dos alunos. | Alta | Um identificador virtual e individual, contendo dados essenciais sobre cada aluno do Campus. | O site Q-académico. | Aplicativo de carteirinha virtual para cada aluno. |
