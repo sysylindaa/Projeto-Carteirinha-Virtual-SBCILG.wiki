@@ -4,8 +4,7 @@
 Este documento tem como objetivo a falta de identificação e controle de presença
 dos alunos do Instituto Campus Angical.
 ## 1.2 Escopo
-Este projeto tem como finalidade de informar o controle acadêmico a
-necessidade de controlar a frequência e identificar cada aluno do campus.
+Este projeto tem como finalidade suprir a necessidade de controlar e identificar a presença referente a vida acadêmica dos alunos do Instituto Campus Angical.
 O controle acadêmico buscar uma solução de controlar a presença dos alunos ,
 sendo que, deve possuir as características principais das funcionalidades do
 projeto.
@@ -16,7 +15,7 @@ Este documento descreve detalhadamente todas as características do sistema
 acadêmico do Instituto Campus Angical a ser desenvolvido,especificando os
 problemas da criação dessa solução. O documento está dividido da seguinte
 maneira: primeiro especificando o problema o que motivou a chegar na solução ,
-em segundo descrevendo as partes importantes para descrever o problema, e por
+em segundo descrevendo as partes importantes para solucionar o problema,e por
 fim todos os recursos do produto apresentados.
 # 2. Posição #
 ## 2.1 Oportunidade de negócio
