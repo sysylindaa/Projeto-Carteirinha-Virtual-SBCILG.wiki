@@ -38,3 +38,20 @@ Nosso projeto visa solucionar este problema por meio do controle do sistema de i
 | que     | O software fornece uma visão geral dos padrões de frequência da população estudantil, ao mesmo tempo em que permite detalhar o nível individual para ver o que está acontecendo com um aluno específico e aumentando o controle a direção. || 
 | diferente do| método tradicional feito manualmente e do site Q-Acadêmico   |
 | nosso  produto| é uma alternativa gratuita e vantajosa para o problema existente.    |
+
+#3. Resumo da parte interessada e do usuário #
+## 3.1 Resumo da parte interessada ##
+| Nome | Descrição | Responsabilidade |
+| ------- | ----------- | ----------|
+| Equipe de Desenvolvimento | Estudantes do Instituto Federal do Piauí (Campus Angical do Piauí ) da disciplina de APS. | Desenvolver e Implementar o software. |
+| Equipe de Gestão de Projetos | Estudantes do Instituto Federal do Piauí (Campus Angical do Piauí ) da disciplina de APS. | Gerir o produto identificando o problema e orientando caminhos e soluções. |
+| Clientes | Instituto Federal do Piauí ( Campus Angical do Piauí ). | Disponibilizar informações sobre os alunos . |
+
+##3.2. Resumo do usuário ##
+| Nome | Descrição |
+| ------- | ---------- |
+| Aluno | Utilização de software para validação de entrada e saída, assim como confirmação de presença nas aulas. |
+| Corpo Docente | Terão a confirmação de presença dos alunos em suas aulas. |
+| Diretoria | Receber informações sobre a entrada/saídas dos alunos, presença nas aulas e seus dados. |
+
+
