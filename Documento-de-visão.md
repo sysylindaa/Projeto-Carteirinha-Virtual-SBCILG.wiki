@@ -39,7 +39,7 @@ Nosso projeto visa solucionar este problema por meio do controle do sistema de i
 | diferente do| método tradicional feito manualmente e do site Q-Acadêmico   |
 | nosso  produto| é uma alternativa gratuita e vantajosa para o problema existente.    |
 
-#3. Resumo da parte interessada e do usuário #
+# 3. Resumo da parte interessada e do usuário #
 ## 3.1 Resumo da parte interessada ##
 | Nome | Descrição | Responsabilidade |
 | ------- | ----------- | ----------|
@@ -47,7 +47,7 @@ Nosso projeto visa solucionar este problema por meio do controle do sistema de i
 | Equipe de Gestão de Projetos | Estudantes do Instituto Federal do Piauí (Campus Angical do Piauí ) da disciplina de APS. | Gerir o produto identificando o problema e orientando caminhos e soluções. |
 | Clientes | Instituto Federal do Piauí ( Campus Angical do Piauí ). | Disponibilizar informações sobre os alunos . |
 
-##3.2. Resumo do usuário ##
+## 3.2. Resumo do usuário ##
 | Nome | Descrição |
 | ------- | ---------- |
 | Aluno | Utilização de software para validação de entrada e saída, assim como confirmação de presença nas aulas. |
