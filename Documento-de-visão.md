@@ -59,6 +59,7 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 ### 3.4.1 Corpo docente ###
 
 | Representantes | -------------------- |
+| -------------- | ----------------------|
 | Descrição      | -------------------- |
 | Tipo           | -------------------- |
 | Responsabilidades | ----------------- |
