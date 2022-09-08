@@ -58,14 +58,14 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 ## 3.4. Perfis dos usuários ##
 ### 3.4.1 Corpo docente ###
 
-| Representantes       |                       |
-| -------------------- | --------------------- |
-| Descrição            |                       |
-| Tipo                 |                       |
-| Responsabilidades    |                       |
-| Critérios de sucesso |                       |
-| Envolvimento         |                       |
-| Comentário/Problemas |                       |
+|    Representantes     |                       |
+| -------------------   | --------------------- |
+| Descrição             |                       |
+| Tipo                  |                       |
+| Responsabilidades     |                       |
+| Critérios de sucesso  |                       |
+| Envolvimento          |                       |
+| Comentário/Problemas  |                       |
 
 ### 3.4.2 Alunos ###
 
