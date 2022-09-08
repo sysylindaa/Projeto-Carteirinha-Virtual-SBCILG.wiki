@@ -58,14 +58,14 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 ## 3.4. Perfis dos usuários ##
 ### 3.4.1 Corpo docente ###
 
-| Representantes | -------------------- |
-| -------------- | ----------------------|
-| Descrição      | -------------------- |
-| Tipo           | -------------------- |
-| Responsabilidades | ----------------- |
-| Critérios de sucesso | -------------- |
-| Envolvimento   | -------------------- |
-| Comentário/Problemas | -------------- |
+| Representantes       |                       |
+| -------------------- | --------------------- |
+| Descrição            |                       |
+| Tipo                 |                       |
+| Responsabilidades    |                       |
+| Critérios de sucesso |                       |
+| Envolvimento         |                       |
+| Comentário/Problemas |                       |
 
 ### 3.4.2 Alunos ###
 
@@ -76,7 +76,7 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 | Responsabilidades    | Utilizar a carteirinha da escola para validar sua entrada/saída.         |
 | Critérios de sucesso | Manter o sistema de frequência funcionando sem maiores dificuldades.     |
 | Envolvimento         | Baixo                                                                    |
-| Comentário/Problemas | ------------------------------------------------------------------------ |
+| Comentário/Problemas |                                                                          |
 
 ## 3.5. Principais da parte interessada ou do Usuário ##
 
