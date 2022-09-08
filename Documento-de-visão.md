@@ -69,7 +69,14 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 
 ### 3.4.2 Alunos ###
 
-
+|    Representantes    |                alunos               |
+| -------------------- | ----------------------------------- |
+| Descrição            | ----------------------------------- |
+| Tipo                 | ----------------------------------- |
+| Responsabilidades    | ----------------------------------- |
+| Critérios de sucesso | ----------------------------------- |
+| Envolvimento         | ----------------------------------- |
+| Comentário/Problemas | ----------------------------------- |
 
 ## 3.5. Principais da parte interessada ou do Usuário ##
 
