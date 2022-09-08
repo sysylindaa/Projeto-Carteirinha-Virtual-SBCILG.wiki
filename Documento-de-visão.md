@@ -55,6 +55,8 @@ Nosso projeto visa gerenciar de forma simples e intuitiva o controle de acesso d
 ## 3.3. Ambiente de usuário ##
 O software será usado em todos os dispositivos Android, tendo sua disponibilidade no aplicativo Google chrome devido a sua performance e por esta disponível em todos os dispositivos desse sistema.
 
+## 3.4. Perfis dos usuários ##
+
 ## 3.5. Principais da parte interessada ou do Usuário ##
 
 | Necessidade | Prioridade | Interesses | Solução Atual | Solução Proposta |
