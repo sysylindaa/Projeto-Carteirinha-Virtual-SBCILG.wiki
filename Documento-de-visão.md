@@ -58,20 +58,20 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 ## 3.4. Perfis dos usuários ##
 ### 3.4.1 Corpo docente ###
 
-|     Representantes     |     Instituto Federal IFPI de Angical    |
-| -------------------    | ------------------------------------- |
+|     Representantes     |                                     Instituto Federal IFPI de Angical                                               |
+| -------------------    | ------------------------------------------------------------------------------------------------------------------- |
 | Descrição              | Representante do IFPI de Angical que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição. |
-| Tipo                   | Funcionarios do IFPI de Angical. |
-| Responsabilidades      | Fornecer as informações dos alunos matriculados na instituição. |
-| Critérios de sucesso   | Diminuir a evasão escolar, gerir e informar aos Diretor e Funcionarios a entrada e saida dos aluno. |
-| Envolvimento           | Alto |
-| Comentário/Problemas   |                       |
+| Tipo                   | Funcionarios do IFPI de Angical.                                                                                    |
+| Responsabilidades      | Fornecer as informações dos alunos matriculados na instituição.                                                     |
+| Critérios de sucesso   | Diminuir a evasão escolar, gerir e informar aos Diretor e Funcionarios a entrada e saida dos aluno.                 |
+| Envolvimento           | Alto                                                                                                                |
+| Comentário/Problemas   |                                                                                                                     |
 
 ### 3.4.2 Alunos ###
 
 |    Representantes    |                                                    alunos                                           |
 | -------------------- | --------------------------------------------------------------------------------------------------- |
-| Descrição            | Estudante matriculado regularmente no Instituto Federal IFPI de Angical.                            |
+| Descrição            | Estudante matriculado regularmente no Instituto Federal IFPI de Angical .                            |
 | Tipo                 | Alunos do IFPI de Angical.                                                                          |
 | Responsabilidades    | Utilizar a carteirinha da escola para validar sua entrada/saída e presença em sala de aula.         |
 | Critérios de sucesso | Manter o sistema de frequência funcionando sem maiores dificuldades.                                |
