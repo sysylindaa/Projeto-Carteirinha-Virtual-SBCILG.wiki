@@ -63,7 +63,7 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 | Descrição              | Representante do IFPI de Angical que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição. |
 | Tipo                   | Funcionarios do IFPI de Angical.                                                                                    |
 | Responsabilidades      | Fornecer as informações dos alunos matriculados na instituição.                                                     |
-| Critérios de sucesso   | Diminuir a evasão escolar, gerir e informar aos Diretor e Funcionarios a entrada e saida dos aluno.                 |
+| Critérios de sucesso   | Diminuir a evasão escolar, gerir e informar aos Diretor e Funcionarios a entrada/saida dos aluno.                   |
 | Envolvimento           | Alto                                                                                                                |
 | Comentário/Problemas   |                                                                                                                     |
 
