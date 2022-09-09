@@ -58,14 +58,14 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 ## 3.4. Perfis dos usuários ##
 ### 3.4.1 Corpo docente ###
 
-|    Representantes     |                       |
-| -------------------   | --------------------- |
-| Descrição             |                       |
-| Tipo                  |                       |
-| Responsabilidades     |                       |
-| Critérios de sucesso  |                       |
-| Envolvimento          |                       |
-| Comentário/Problemas  |                       |
+|     Representantes     |     IFPI, Campus Angical do Piauí     |
+| -------------------    | ------------------------------------- |
+| Descrição              | Representante do campos IFPI de Angical que busca uma forma eficiente de gerir a vida acadêmica dos alunos da instituição. |
+| Tipo                   | Funcionarios do campos IFPI de Angical. |
+| Responsabilidades      | Fornecer as informações dos alunos matriculados na instituição. |
+| Critérios de sucesso   | Diminuir a evasão escolar, gerir e informar os Diretor e Funcionarios a entrada e saida dos aluno. |
+| Envolvimento           | Alto |
+| Comentário/Problemas   |                       |
 
 ### 3.4.2 Alunos ###
 
