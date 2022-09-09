@@ -69,14 +69,14 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 
 ### 3.4.2 Alunos ###
 
-|    Representantes    |                                    alunos                                |
-| -------------------- | ------------------------------------------------------------------------ |
-| Descrição            | Estudante matriculado regularmente no Instituto Federal IFPI de Angical. |
-| Tipo                 | Alunos do IFPI de Angical.                                               |
-| Responsabilidades    | Utilizar a carteirinha da escola para validar sua entrada/saída.         |
-| Critérios de sucesso | Manter o sistema de frequência funcionando sem maiores dificuldades.     |
-| Envolvimento         | Baixo                                                                    |
-| Comentário/Problemas |                                                                          |
+|    Representantes    |                                                    alunos                                           |
+| -------------------- | --------------------------------------------------------------------------------------------------- |
+| Descrição            | Estudante matriculado regularmente no Instituto Federal IFPI de Angical.                            |
+| Tipo                 | Alunos do IFPI de Angical.                                                                          |
+| Responsabilidades    | Utilizar a carteirinha da escola para validar sua entrada/saída e presença em sala de aula.         |
+| Critérios de sucesso | Manter o sistema de frequência funcionando sem maiores dificuldades.                                |
+| Envolvimento         | Baixo                                                                                               |
+| Comentário/Problemas |                                                                                                     |
 
 ## 3.5. Principais da parte interessada ou do Usuário ##
 
