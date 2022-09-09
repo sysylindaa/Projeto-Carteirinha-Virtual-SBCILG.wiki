@@ -85,3 +85,18 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 | Gerir a vida acadêmica dos alunos. | Alta | Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. | Nenhuma solução atual para este problema. | Exercer uma gestão mais eficiente da vida acadêmica dos alunos com o auxílio de um sistema de software prático. |
 | Confirmação de presença do aluno em sala de aula. | Alta | A chamada é feita da maneira tradicional, aluno por aluno, tomando muito tempo da aula. | Cada professor terá seu QR Code, dessa forma os alunos poderão confirmar presença por meio do celular, utilizando o scanner. |
 | Identificação dos alunos. | Alta | Um identificador virtual e individual, contendo dados essenciais sobre cada aluno do Campus. | O site Q-académico. | Aplicativo de carteirinha virtual para cada aluno. |
+
+# 4. Visão geral do produto #
+
+## 4.1 Perspectiva do produto
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos alunos utilizando um leitor de código de barra, existente na instituição. O leitor vai fazer a identificação de cada aluno através da carteirinha, a partir dessa leitura, todos os dados do aluno serão direcionados de forma segura para um banco de dados. E a partir daí a instituição terá o controle de frequência dos alunos que estarão participando das aulas.   
+
+## 4.2 Resumo das capacidades  
+| Benefícios para o cliente | Recursos de suporte |
+
+| Benefícios para o cliente                                       | Recursos de suporte                                                                  |
+| ----------------------------------------------------------------| ------------------------------------------------------------------------------------ |
+| Possuir o controle de frequência e de entrada/saída dos alunos. | A entrada/saída serão verificadas pelo leitor de Qr code, onde cada aluno possuirá um Qr code. |
+| Manter a direção sempre informada sobre quais alunos estarão em sala de aula | A direção ira receber um relatório mensal, com as faltas e horários que os mesmos entraram e saíram da instituição. |
+|Obter acesso rápido aos dados do aluno. | A carteirinha pode conter todos os dados do aluno, isso poderá levar o aluno verificar seus dados pessoais. | 
+
