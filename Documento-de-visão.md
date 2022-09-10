@@ -100,3 +100,15 @@ O sistema irá oferecer uma maneira informatizada e eficiente de controlar a ent
 | Manter a direção sempre informada sobre quais alunos estarão em sala de aula | A direção ira receber um relatório mensal, com as faltas e horários que os mesmos entraram e saíram da instituição. |
 |Obter acesso rápido aos dados do aluno. | A carteirinha pode conter todos os dados do aluno, isso poderá levar o aluno verificar seus dados pessoais. | 
 
+# 5. Recursos do projeto #
+## 5.1 Manter aluno, responsável, professor e controle acadêmico
+A carteirinha virtual manterá informações dos alunos, responsáveis, professores e informações sobre controle acadêmico.
+## 5.2 Controle de entrada e saída dos alunos
+O sistema terá controle também sobre a entrada e saída dos alunos da instituição, esse controle será feito por meio de um Qr code, que será EXCLUSIVO de cada aluno.
+## 5.3 Notificar o responsável
+Outra funcionalidade ofertada pela Carteirinha Virtual será notificação da situação acadêmica do aluno, o sistema notificará os pais ou responsáveis de: suspensões, observações, faltas e notificações em geral.
+## 5.4 Calendário de aulas/provas
+O sistema reserva horário das aulas, nomes dos professores de cada disciplina, data e hora das provas, além de quem realizará sua aplicação.
+## 5.5 Aluno consultor
+As informações de acesso ao escolar dos alunos, que terá as seguintes informações: número de faltas, históricos de presença e suspensões.
+
