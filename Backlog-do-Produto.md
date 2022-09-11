@@ -8,6 +8,6 @@
 | US05 | Eu como professor desejo ter acesso a situação de cada aluno na matéria que eu leciono, incluindo: notas, presenças, observações e informações pessoais tais quais como e-mail e matrícula | 0 |
 | US06 | Eu como diretor desejo manter turmas para organizar os alunos devidamente em suas turmas | 0 |
 | US07 | Eu como aluno desejo ter acesso as minhas atividades escolares e manter os professores informados sobre a minha situação e dúvidas sobre a disciplina | 0 |
-| US08 | Eu como aluno desejo informar e justificar as minhas faltas | 0 |
+| US08 | Eu como aluno desejo informar e justificar as minhas faltas. | 0 |
 | US09 | Eu como professor desejo estar atento aos comportamentos dos alunos e evitar evasão escolar ou faltas constantes. | 0 |
 | US10 | Eu como diretor desejo ser informado e notificado a vida acadêmica de cada aluno.| 0 |
