@@ -10,3 +10,4 @@
 | us07 | Eu como aluno desejo ter acesso as minhas atividades escolares e manter os professores informados sobre a minha situação e dúvidas sobre a disciplina | 0 |
 | us08 | Eu como aluno desejo informar e justificar as minhas faltas | 0 |
 | us09 | Eu como professor desejo estar atento aos comportamentos dos alunos e evitar evasão escolar ou faltas constantes. | 0 |
+| us10 | Eu como diretor desejo ser informado e notificado a vida acadêmica de cada aluno.| 0 |
