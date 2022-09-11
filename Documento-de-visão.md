@@ -33,7 +33,7 @@ Nosso projeto visa gerenciar de forma simples e intuitiva o controle de acesso d
 | ------- | ------------------- |
 | que     | necessitam ter uma ferramenta de controle da frequência do aluno|
 | o(a)    | Database é uma aplicação web|
-| que     | O software fornece uma visão geral dos padrões de frequência da população estudantil, ao mesmo tempo em que permite detalhar o nível individual para ver o que está acontecendo com um aluno específico e aumentando o controle a direção. || 
+| que     | O software forneça uma visão geral dos padrões de frequência da população estudantil, ao mesmo tempo em que permite detalhar o nível individual para ver o que está acontecendo com um aluno específico e aumentando o controle a direção. || 
 | diferente do| método tradicional feito manualmente e do site Q-Acadêmico   |
 | nosso  produto| é uma alternativa gratuita e vantajosa para o problema existente.    |
 
