@@ -27,5 +27,5 @@
 ### Valor Agregado ###
 - O usuário diretor/secretário conseguirão ter acesso a vida acadêmica de cada aluno (presenças e faltas, dados, situação).
 - O usuário aluno conseguirá visualizar suas atividades escolares, assim como também poderá informar e justificar suas faltas.
-- o usuário pertencente ao controle acadêmico terá acesso as informações dos usuários aluno bem como poderá editar as informação em caso de erro.
+- o usuário pertencente ao controle acadêmico, terá acesso as informações dos usuários aluno bem como poderá editar as informação em caso de erro.
 
