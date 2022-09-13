@@ -14,14 +14,13 @@
 > Data início: XX-XX-2022. Data fim: XX-XX-2022
 
 ### Histórias ###
-- US01 - Ser notificado sobre o aluno.
-- US02 - Acessar as faltas/presenças.
-- US03 - Acessar as informações dos alunos.
-- US04 - Acessar o horário de aulas.
-- US05 - Acessar a situação do aluno.
-- US06 - Manter turmas.
-- US07 - Justificar e informar faltas.
-- US08 - Informar e notificar sobre o aluno.
+- US01 - Acessar as faltas/presenças.
+- US02 - Acessar as informações dos alunos.
+- US03 - Acessar o horário de aulas.
+- US04 - Acessar a situação do aluno.
+- US05 - Manter turmas.
+- US06 - Justificar e informar faltas.
+- US07 - Informar e notificar sobre o aluno.
 
 ### Valor Agregado ###
 - O usuário diretor/secretário conseguirão ter acesso a vida acadêmica de cada aluno (presenças e faltas, dados, situação).
