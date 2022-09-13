@@ -16,7 +16,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Professor    | O professor pode consultar dados dos alunos e gerar notificação                                   |
 
 ## 2.2 Descrições de Casos de Uso ##
-
+| Caso de Uso | Descrição |
+|------------ | --------- |
+|             |           |
+|             |           |
 
 # 3. Visão Lógica #
 ## 3.1 Classe ##
