@@ -83,7 +83,7 @@ O software será usado em todos os dispositivos Android, tendo sua disponibilida
 | Necessidade | Prioridade | Interesses | Solução Atual | Solução Proposta |
 | -------- | ------------ | ----------- | ----------- | ----------- |
 | Gerir a vida acadêmica dos alunos. | Alta | Manter o controle diário de entrada/saída dos alunos e controlar as atividades acadêmicas. | Nenhuma solução atual para este problema. | Exercer uma gestão mais eficiente da vida acadêmica dos alunos com o auxílio de um sistema de software prático. |
-| Confirmação de presença do aluno em sala de aula. | Alta | A chamada é feita da maneira tradicional, aluno por aluno, tomando muito tempo da aula. | Cada professor terá seu QR Code, dessa forma os alunos poderão confirmar presença por meio do celular, utilizando o scanner. |
+| Confirmação de presença do aluno em sala de aula. | Alta | Praticidade na confirmação de presença e controle de faltas. | A chamada é feita da maneira tradicional, aluno por aluno, tomando muito tempo da aula.| Cada professor terá seu QR Code, dessa forma os alunos poderão confirmar presença por meio do celular, utilizando o scanner.|
 | Identificação dos alunos. | Alta | Um identificador virtual e individual, contendo dados essenciais sobre cada aluno do Campus. | O site Q-académico. | Aplicativo de carteirinha virtual para cada aluno. |
 
 # 4. Visão geral do produto #
