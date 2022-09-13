@@ -14,3 +14,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Diretor      | O Diretor irá manter os dados do corpo docente, dos alunos e poderá consultar os dados dos alunos |
 | Aluno        | O aluno irá registrar sua entrada e saída e poderá consultar seus dados                           |
 | Professor    | O professor pode consultar dados dos alunos e gerar notificação                                   |
+
+## 2.2 Descrições de Casos de Uso ##
+
+
+# 3. Visão Lógica #
+## 3.1 Classe ##
+
