@@ -14,10 +14,10 @@
 > Data início: XX-XX-2022. Data fim: XX-XX-2022
 
 ### Histórias ###
-- US01 - Acessar as faltas/presenças.
-- US02 - Acessar as informações dos alunos.
-- US03 - Acessar o horário de aulas.
-- US04 - Acessar a situação do aluno.
+- US01 - Visualizar as faltas/presenças.
+- US02 - Visualizar as informações dos alunos.
+- US03 - Visualizar o horário de aulas.
+- US04 - Visualizar a situação do aluno.
 - US05 - Manter turmas.
 - US06 - Justificar e informar faltas.
 - US07 - Informar e notificar sobre o aluno.
