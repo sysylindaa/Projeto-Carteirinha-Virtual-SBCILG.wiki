@@ -26,19 +26,10 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC05 - Manter Responsáveis        | Criar, alterar ou deletar um responsável de um aluno           |
 | UC06 - Aluno Consultor            | Fazer a busca pelo histórico de um aluno.                      |
 | UC07 - Exibir número de faltas    | Acesse o número de faltas de um determinado aluno.             |
-| UC08 - Visualizar Boletim         | Acesse o boletim de um aluno determinado.                      | 
-| UC09 - Mostrar opções/suspensões  | Acesse o número de um determinados/suspensões.                 |
-| UC10 - Dar nota                   | Adicionar notas dos alunos.                                    |
-| UC11 - Registrador entrada/saída  | Registrar a hora de entrada ou saída do aluno.                 |
-| UC12 - Notificar os Responsáveis  | Mandar SMS para os responsáveis ​​após a entrada/saída do aluno. |
-| UC13 - Manter corpo docente       | Criar, alterar ou excluir um membro do corpo docente.          |
-| UC14 - Fazer login                | Acesse as funcionalidades do sistema.                          |
-
-<!--EndFragment-->
-</body>
-</html>
-
+| UC08 - Mostrar opções/suspensões  | Acesse o número de um determinados/suspensões.                 |
+| UC09 - Registrador entrada/saída  | Registrar a hora de entrada ou saída do aluno.                 |
+| UC10 - Manter corpo docente       | Criar, alterar ou excluir um membro do corpo docente.          |
+| UC11 - Fazer login                | Acesse as funcionalidades do sistema.                          |
 
 # 3. Visão Lógica #
 ## 3.1 Classe ##
-
