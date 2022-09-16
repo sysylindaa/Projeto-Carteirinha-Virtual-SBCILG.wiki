@@ -15,6 +15,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | Aluno        | O aluno irá registrar sua entrada/saída e poderá consultar seus dados                             |
 | Professor    | O professor pode consultar as presenças e faltas dos alunos em suas respequitivas materias        |
 
+#2.0 Visão dos Casos de Uso
+
+
 ## 2.2 Descrições de Casos de Uso ##
 
 |            Caso de Uso            |                          Descrição                             |
