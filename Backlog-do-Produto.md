@@ -9,6 +9,8 @@
 | US06 | Eu como aluno desejo informar e justificar as minhas faltas. | 0 |
 | US07 | Eu como diretor desejo ser informado e notificado a vida acadêmica de cada aluno.| 0 |
 | US08 | Eu como Sistema desejo informar o responsável sobre o aluno. | 0 |
+| US09 | Eu como diretor desejo ter acesso aos professores e o controle acadêmico de suas matérias. | 0 |
+| US10 | Eu como diretor desejo ter acesso aos alunos e seus históricos. | 0 |
 
 # Planejamento da Release #
 ## Release 01 - Acessos e controle acadêmico (Aluno) ##
@@ -23,6 +25,8 @@
 - US06 - Justificar e informar faltas.
 - US07 - Informar e notificar sobre o aluno.
 - US08 - Notificar sobre o aluno.
+- US09 - Manter professores.
+- US10 - Manter alunos. 
 
 ### Valor Agregado ###
 - O usuário diretor/secretário conseguirão ter acesso a vida acadêmica de cada aluno (presenças e faltas, dados, situação).
