@@ -8,7 +8,7 @@
 | US05 | Eu como diretor desejo acesso as turmas para organizar os alunos devidamente em suas turmas | 0 |
 | US06 | Eu como aluno desejo informar e justificar as minhas faltas. | 0 |
 | US07 | Eu como diretor desejo ser informado e notificado a vida acadêmica de cada aluno.| 0 |
-| us08 | Eu como sistema desejo informar o responsável sobre o aluno. | 0 |
+| us08 | Eu como Sistema desejo informar o responsável sobre o aluno. | 0 |
 
 # Planejamento da Release #
 ## Release 01 - Acessos e controle acadêmico (Aluno) ##
