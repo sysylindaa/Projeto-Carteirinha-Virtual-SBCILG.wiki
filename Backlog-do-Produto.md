@@ -8,6 +8,7 @@
 | US05 | Eu como diretor desejo acesso as turmas para organizar os alunos devidamente em suas turmas | 0 |
 | US06 | Eu como aluno desejo informar e justificar as minhas faltas. | 0 |
 | US07 | Eu como diretor desejo ser informado e notificado a vida acadêmica de cada aluno.| 0 |
+| us08 | Eu como sistema desejo informar o responsável sobre o aluno. | 0 |
 
 # Planejamento da Release #
 ## Release 01 - Acessos e controle acadêmico (Aluno) ##
@@ -21,6 +22,7 @@
 - US05 - Manter turmas.
 - US06 - Justificar e informar faltas.
 - US07 - Informar e notificar sobre o aluno.
+- us08 - Notificar sobre o aluno.
 
 ### Valor Agregado ###
 - O usuário diretor/secretário conseguirão ter acesso a vida acadêmica de cada aluno (presenças e faltas, dados, situação).
