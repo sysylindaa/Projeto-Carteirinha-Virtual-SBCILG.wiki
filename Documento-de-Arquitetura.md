@@ -14,7 +14,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 |     Ator     |                                            Descrição                                              |
 | ------------ | ------------------------------------------------------------------------------------------------- |
-| Diretor      | O Diretor irá manter os dados do corpo docente dos alunos, assim como também consultar os mesmos. |
+| Diretoria     | O Diretor irá manter os dados do corpo docente dos alunos, assim como também consultar os mesmos. |
 | Aluno        | O aluno irá registrar sua entrada/saída e poderá consultar seus dados                             |
 | Professor    | O professor pode consultar as presenças e faltas dos alunos em suas respequitivas materias        |
 
