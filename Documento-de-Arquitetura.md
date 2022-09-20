@@ -7,6 +7,9 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 # 2. Visão dos Casos de Uso #
 
+![diagramaapsInf2](https://user-images.githubusercontent.com/112479896/191235492-ffbfe5dc-f866-41af-a49a-160000a31bec.png)
+
+
 ## 2.1 Atores de Casos de Uso ##
 
 |     Ator     |                                            Descrição                                              |
