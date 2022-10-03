@@ -35,4 +35,5 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 # 3. Visão Lógica #
 ## 3.1 Classe ##
-![](caang.2021119iinf20@aluno.ifpi.edu.br)
+
+![](https://drive.google.com/file/d/1rmXRVkJJA6BVollafLSI4AAObFpKCtRJ/view?usp=sharing)
