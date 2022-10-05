@@ -36,4 +36,3 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 # 3. Visão Lógica #
 ## 3.1 Classe ##
 
-![](https://drive.google.com/file/d/1N86sGXcyBWxSjMM-23bZmrmoCXhZYFI1/view)
