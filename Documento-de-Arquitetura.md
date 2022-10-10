@@ -12,26 +12,26 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ## 2.1 Atores de Casos de Uso ##
 
-|     Ator     |                                            Descrição                                              |
-| ------------ | ------------------------------------------------------------------------------------------------- |
-| Diretoria    | O Diretor irá manter os dados do corpo docente dos alunos, assim como também consultar os mesmos. |
-| Aluno        | O aluno irá registrar sua entrada/saída e poderá consultar seus dados                             |
-| Professor    | O professor pode consultar as presenças e faltas dos alunos em suas respequitivas materias        |
+|     Ator     |                                            Descrição                                                  |
+| ------------ | ----------------------------------------------------------------------------------------------------- |
+| coordenador  | O coordenador irá manter os dados do corpo docente dos alunos, assim como também consultar os mesmos. |
+| Aluno        | O aluno irá registrar sua entrada/saída e poderá consultar seus dados                                 |
+| Professor    | O professor pode consultar as presenças e faltas dos alunos em suas respequitivas materias            |
 
 ## 2.2 Descrições de Casos de Uso ##
 
-|            Caso de Uso            |                          Descrição                             |
-| --------------------------------  | -------------------------------------------------------------- |
-| UC01 - Manter alunos              | Criar, alterar ou excluir um aluno.                            | 
-| UC02 - Registrador de advertência | Registrar uma nova advertência para um aluno.                  |
-| UC03 - Registrador de Suspensão   | Registrar uma nova suspensão para um aluno.                    |
-| UC04 - Notificação de advertência | Notificação do registrador sobre advertência para aluno.       |
-| UC05 - Aluno Consultor            | Fazer a busca pelo histórico de um aluno.                      |
-| UC06 - Exibir número de faltas    | Acesse o número de faltas de um determinado aluno.             |
+|            Caso de Uso            |                          Descrição                                     |
+| --------------------------------  | ---------------------------------------------------------------------- |
+| UC01 - Manter alunos              | Criar, alterar ou excluir um aluno.                                    | 
+| UC02 - Registrador de advertência | Registrar uma nova advertência para um aluno.                          |
+| UC03 - Registrador de Suspensão   | Registrar uma nova suspensão para um aluno.                            |
+| UC04 - Notificação de advertência | Notificação do registrador sobre advertência para aluno.               |
+| UC05 - Aluno Consultor            | Fazer a busca pelo histórico de um aluno.                              |
+| UC06 - Exibir número de faltas    | Acesse o número de faltas de um determinado aluno.                     |
 | UC07 - Mostrar advertências       | Acesse o número de um advertências/suspensões, e as suas informações.  |
-| UC08 - Registrador entrada/saída  | Registrar a hora de entrada/saída do aluno.                    |
-| UC09 - Manter corpo docente       | Criar, alterar ou excluir um membro do corpo docente.          |
-| UC10 - Fazer login                | Acesse as funcionalidades do sistema.                          |
+| UC08 - Registrador entrada/saída  | Registrar a hora de entrada/saída do aluno.                            |
+| UC09 - Manter corpo docente       | Criar, alterar ou excluir um membro do corpo docente.                  |
+| UC10 - Fazer login                | Acesse as funcionalidades do sistema.                                  |
 
 # 3. Visão Lógica #
 ## 3.1 Classe ##
