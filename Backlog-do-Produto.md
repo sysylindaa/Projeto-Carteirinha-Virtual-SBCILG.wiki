@@ -28,6 +28,6 @@
 - US10 - Manter alunos. 
 
 ### Valor Agregado ###
-- O usuário diretor/secretário conseguirão ter acesso a vida acadêmica de cada aluno (presenças e faltas, dados, situação).
+- O usuário coordenador/secretário conseguirão ter acesso a vida acadêmica de cada aluno (presenças e faltas, dados, situação).
 - o usuário pertencente ao controle acadêmico, terá acesso as informações dos usuários aluno bem como poderá editar as informação em caso de erro.
 
