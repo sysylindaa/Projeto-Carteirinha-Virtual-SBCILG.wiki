@@ -1,5 +1,5 @@
 # Histórias de Usuário # 
 | Identificador  | História | Pontuação|
 | ------------- | ------------- |
-| US01 | Eu como aluno,  |
-| Content Cell  | Content Cell  |
+| US01 | Eu como aluno, gostaria de poder ter acesso aos horários das minhas aulas |
+| US02 |  |
