@@ -11,11 +11,11 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 ## 2.1 Atores de Casos de Uso ##
 
-|     Ator     |                                            Descrição                                              |
-| ------------ | ------------------------------------------------------------------------------------------------- |
+|     Ator     |                                            Descrição                                                  |
+| ------------ | ----------------------------------------------------------------------------------------------------- |
 | Coordenação    | Coordenador irá manter os dados do corpo docente dos alunos, assim como também consultar os mesmos. |
-| Aluno        | O aluno irá registrar sua entrada/saída e poderá consultar seus dados                             |
-| Professor    | O professor pode consultar as presenças e faltas dos alunos em suas respequitivas materias        |
+| Aluno        | O aluno irá registrar sua entrada/saída e poderá consultar seus dados                                 |
+| Professor    | O professor pode consultar as presenças e faltas dos alunos em suas respectivas matérias.             |
 
 ## 2.2 Descrições de Casos de Uso ##
 
