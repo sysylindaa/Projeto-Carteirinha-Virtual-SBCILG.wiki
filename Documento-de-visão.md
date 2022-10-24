@@ -1,8 +1,8 @@
 # PROJETO CARTEIRINHA VIRTUAL #
 # 1. Introdução #
 ## 1.1 Propósito
-Este documento tem como objetivo a falta de identificação e controle de presença
-dos alunos do Instituto Campus Angical.
+Este documento tem como finalidade controlar e identificar a presença
+dos alunos do Instituto Federal Campus Angical.
 ## 1.2 Escopo
 Este projeto tem como finalidade suprir a necessidade de controlar e identificar a presença referente a vida acadêmica dos alunos do Instituto Campus Angical.
 O controle acadêmico buscar uma solução de controlar a presença dos alunos ,
