@@ -107,8 +107,8 @@ A carteirinha virtual manterá informações dos alunos, professores e informaç
 O sistema terá controle também sobre a entrada e saída dos alunos da instituição, esse controle será feito por meio de um Qr code, que será EXCLUSIVO de cada aluno.
 ## 5.3 Notificar o responsável
 Outra funcionalidade ofertada pela Carteirinha Virtual será notificação da situação acadêmica do aluno, o sistema notificará os pais ou responsáveis de: suspensões, observações, faltas e notificações em geral.
-## 5.4 Calendário de aulas/provas
-O sistema reserva horário das aulas, nomes dos professores de cada disciplina, data e hora das provas, além de quem realizará sua aplicação.
+## 5.4 Calendário de aulas
+O sistema reserva horário das aulas, nomes dos professores de cada disciplina.
 ## 5.5 Aluno consultor
 As informações de acesso ao escolar dos alunos, que terá as seguintes informações: número de faltas, históricos de presença e suspensões.
 
