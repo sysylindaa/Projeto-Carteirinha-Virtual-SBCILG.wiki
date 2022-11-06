@@ -29,8 +29,7 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 | UC06 - Exibir número de faltas    | Acesse o número de faltas de um determinado aluno.             |
 | UC07 - Mostrar advertências       | Acesse o número de um advertências/suspensões, e as suas informações.  |
 | UC08 - Registrador entrada/saída  | Registrar a hora de entrada/saída do aluno.                    |
-| UC09 - Manter corpo docente       | Criar, alterar ou excluir um membro do corpo docente.          |
-| UC10 - Fazer login                | Acesse as funcionalidades do sistema.                          |
+| UC09 - Fazer login                | Acesse as funcionalidades do sistema.                          |
 
 # 3. Visão Lógica #
 ## 3.1 Classe ##
