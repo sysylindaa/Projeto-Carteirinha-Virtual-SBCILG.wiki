@@ -50,10 +50,10 @@ Nosso projeto visa gerenciar de forma simples e intuitiva o controle de acesso d
 | ------- | ---------- |
 | Aluno | Utilização de software para validação de entrada e saída, assim como confirmação de presença nas aulas. |
 | Corpo Docente | Terão a confirmação de presença dos alunos em suas aulas. |
-| Cordenação | Receber informações sobre a entrada/saídas dos alunos, presença nas aulas e seus dados. |
+| Coordenação | Receber informações sobre a entrada/saídas dos alunos, presença nas aulas e seus dados gerais. |
 
 ## 3.3. Ambiente de usuário ##
-O software será usado em todos os dispositivos Android, tendo sua disponibilidade no aplicativo Google chrome devido a sua performance e por esta disponível em todos os dispositivos desse sistema.
+O software será usado em todos os dispositivos Android e IOS, tendo sua disponibilidade no aplicativo Google chrome devido a sua performance e por esta disponível em todos os dispositivos desse sistema.
 
 ## 3.4. Perfis dos usuários ##
 ### 3.4.1 Corpo docente ###
