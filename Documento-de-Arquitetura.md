@@ -32,4 +32,4 @@ Este artefato documenta assuntos relacionados a visões de casos de uso e de ló
 
 # 3. Visão Lógica #
 ## 3.1 Classe ##
-![image](https://user-images.githubusercontent.com/112810845/200544177-c4e871a8-5cdb-49d5-87d0-9b0a8daa53a3.png)
+https://mail.google.com/mail/u/0?ui=2&ik=a86882efa4&attid=0.1&permmsgid=msg-f:1748923985349242709&th=18456d1935e6ef55&view=att&disp=safe&realattid=18456cd85e5aa9afa851
